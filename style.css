@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.card {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+.foto {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.foto img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #b0bec5;
+    margin-bottom: 30px;
+}
+
+.biodata {
+    display: grid;
+    gap: 15px;
+}
+
+.item {
+    background: rgba(255,255,255,0.08);
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.item b {
+    display: block;
+    color: #90caf9;
+    margin-bottom: 6px;
+}
+
+.keahlian {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    background: #1976d2;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.item a {
+    color: #90caf9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.item a:hover {
+    text-decoration: underline;
+}
+
+.pendidikan p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #b0bec5;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .foto img {
+        width: 150px;
+        height: 150px;
+    }
+}
